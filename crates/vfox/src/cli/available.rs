@@ -1,6 +1,6 @@
 use vfox::{Vfox, VfoxResult};
 
-#[derive(clap::Args)]
+#[derive(usage_rs::Args)]
 pub struct Available {}
 
 impl Available {

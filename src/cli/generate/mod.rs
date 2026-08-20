@@ -1,4 +1,3 @@
-use clap::Subcommand;
 use std::path::{Path, PathBuf};
 
 mod bootstrap;
@@ -11,14 +10,14 @@ mod task_stubs;
 mod tool_stub;
 
 /// Generate files for various tools/services
-#[derive(Debug, clap::Args)]
-#[clap(visible_alias = "gen", alias = "g")]
+#[derive(Debug, usage_rs::Args)]
+#[command(visible_alias = "gen", alias = "g")]
 pub struct Generate {
-    #[clap(subcommand)]
+    #[arg(subcommand)]
     command: Commands,
 }
 
-#[derive(Debug, Subcommand)]
+#[derive(Debug, usage_rs::Subcommands)]
 enum Commands {
     Bootstrap(bootstrap::Bootstrap),
     Config(config::Config),
