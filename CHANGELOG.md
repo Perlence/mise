@@ -1,5 +1,17 @@
 # Changelog
 
+## [2026.8.11](https://github.com/jdx/mise/compare/v2026.8.10..v2026.8.11) - 2026-08-20
+
+### 📚 Documentation
+
+- **(bootstrap)** warn when brew-cask replaces apps (TCC) by @jdx in [#12223](https://github.com/jdx/mise/pull/12223)
+
+### 📦 Aqua Registry Updates
+
+#### Updated Packages (1)
+
+- [`Arata1202/ascdir`](https://github.com/Arata1202/ascdir)
+
 ## [2026.8.10](https://github.com/jdx/mise/compare/v2026.8.9..v2026.8.10) - 2026-08-20
 
 ### 🚀 Features
